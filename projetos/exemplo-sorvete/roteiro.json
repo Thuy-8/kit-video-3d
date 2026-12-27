@@ -1,0 +1,47 @@
+{
+  "titulo": "E se chovesse sorvete?",
+  "formato": "vertical",
+  "personagens": {
+    "narrador": { "voz": "homem", "rapidez": 1.12, "cor": "#ffe93a" },
+    "zeca": {
+      "voz": "mulher", "tom": 1.1, "rapidez": 0.95, "cor": "#8fe3ff",
+      "boneco": { "pele": "#a86f4a", "cabelo": "curto", "corCabelo": "#2a1a14", "camisa": "#ffb02e", "calca": "#2f5fb8", "sapato": "#e8483f", "acessorio": "bone", "corAcessorio": "#e8483f", "tamanho": 0.9 }
+    },
+    "lurdes": {
+      "voz": "mulher", "tom": 0.96, "rapidez": 1.08, "cor": "#ffb0dc",
+      "boneco": { "pele": "#e6b08a", "cabelo": "coque", "corCabelo": "#b9b4c4", "camisa": "#8a5ad8", "saia": "#6a3fb8", "calca": "#e6b08a", "acessorio": "oculos", "corAcessorio": "#2a2230" }
+    }
+  },
+  "falas": [
+    { "id": "a1", "quem": "narrador", "texto": "Tá chovendo sorvete! E no começo, todo mundo amou." },
+    { "id": "b1", "quem": "zeca", "texto": "Vó! É de morango!" },
+    { "id": "b2", "quem": "lurdes", "texto": "Pega a panela grande, Zeca!", "pausa": 0.2 },
+    { "id": "c1", "quem": "narrador", "texto": "Só que no segundo dia, não parou. E o sorvete começou a subir." },
+    { "id": "c2", "quem": "zeca", "texto": "Socorro! Meu pé ficou grudado!", "pausa": 0.2 },
+    { "id": "d1", "quem": "narrador", "texto": "No terceiro dia, o céu ficou escuro. E apareceu uma bola gigante." },
+    { "id": "d2", "quem": "lurdes", "texto": "Isso é um meteoro?" },
+    { "id": "d3", "quem": "zeca", "texto": "Não, vó. É a cobertura.", "pausa": 0.3 },
+    { "id": "e1", "quem": "narrador", "texto": "Três dias antes, o Zeca fez um pedido." },
+    { "id": "e2", "quem": "zeca", "texto": "Eu queria que nunca mais faltasse sorvete.", "pausa": 0.2 },
+    { "id": "e3", "quem": "narrador", "texto": "E foi por isso que...", "pausa": 0.05 }
+  ],
+  "musica": [
+    { "em": 0, "estilo": "alegre" },
+    { "em": "c1", "estilo": "curiosa" },
+    { "em": "c2", "estilo": "corrida" },
+    { "em": "d1", "estilo": "tensa" },
+    { "em": "e1", "estilo": "magica" }
+  ],
+  "efeitos": [
+    { "em": 0, "som": "batida" },
+    { "em": "b1", "som": "pop" },
+    { "em": "c1", "palavra": 5, "som": "susto" },
+    { "em": "c1", "palavra": 11, "som": "agua" },
+    { "em": "c2", "som": "queda" },
+    { "em": "d1", "palavra": 7, "som": "tremor" },
+    { "em": "d1", "palavra": 9, "som": "batida" },
+    { "em": "d3", "som": "pop" },
+    { "em": "e2", "som": "brilho" },
+    { "em": "e3", "palavra": 4, "som": "subida" }
+  ]
+}

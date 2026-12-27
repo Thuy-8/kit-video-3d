@@ -1,0 +1,7 @@
+{
+  "name": "video-3d-com-ia",
+  "private": true,
+  "description": "Kit pra fazer vídeos 3D com IA, pelo celular",
+  "license": "MIT",
+  "dependencies": { "puppeteer-core": "23.11.1", "three": "0.170.0" }
+}

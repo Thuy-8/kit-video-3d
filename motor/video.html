@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vídeo</title>
+<style>
+@font-face{font-family:Mont;src:url(/motor/fontes/Montserrat.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;overflow:hidden;font-family:Mont;font-weight:900;color:#fff}
+#tudo,#imagem,#gl,#brilho,#borda,#clarao,#cor{position:absolute;inset:0;width:100%;height:100%}
+#tudo{overflow:hidden}
+#brilho{mix-blend-mode:screen;opacity:.42;filter:blur(20px)}
+#borda{background:radial-gradient(80% 72% at 50% 48%,transparent 60%,rgba(0,0,12,.42))}
+#clarao{background:#fff;opacity:0}#cor{mix-blend-mode:multiply;opacity:0}
+.borda{-webkit-text-stroke:.21em #000;paint-order:stroke fill;text-shadow:0 .08em 0 #000}
+#titulo{position:absolute;left:50%;width:max-content;text-align:center;line-height:1.04;color:#ffd21f;letter-spacing:-.02em;transform-origin:50% 50%;white-space:pre}
+#legenda{position:absolute;left:50%;white-space:nowrap;line-height:1.1;text-transform:uppercase}
+#legenda span{display:inline-block;margin:0 .17em}
+#contador{position:absolute;left:0;width:100%;text-align:center;color:#ffd21f;line-height:1;text-transform:uppercase;transform:skewX(-8deg)}
+.etiqueta{position:absolute;left:0;top:0;white-space:nowrap;background:#17151d;border:.12em solid;border-radius:.42em;padding:.22em .5em;line-height:1.05}
+</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js"}}</script></head>
+<body><div id="tudo"><div id="imagem"><canvas id="gl"></canvas><canvas id="brilho"></canvas></div><div id="borda"></div><div id="cor"></div><div id="clarao"></div><div id="etiquetas"></div><div id="titulo" class="borda"></div><div id="contador" class="borda"></div><div id="legenda" class="borda"></div></div>
+<script type="module" src="/motor/palco.js"></script></body></html>

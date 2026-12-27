@@ -1,0 +1,17 @@
+{
+  "titulo": "E se todo mundo pudesse voar?",
+  "formato": "vertical",
+  "personagens": {
+    "narrador": { "voz": "homem", "rapidez": 1.12, "cor": "#ffe93a" },
+    "nina": {
+      "voz": "mulher", "tom": 1.12, "rapidez": 1.08, "cor": "#ffb0dc",
+      "boneco": { "pele": "#e6b08a", "cabelo": "cachos", "corCabelo": "#7a3a24", "camisa": "#2fae8a", "saia": "#f2f0e6", "acessorio": "laco", "corAcessorio": "#ffcf3a" }
+    }
+  },
+  "falas": [
+    { "id": "a1", "quem": "narrador", "texto": "E se todo mundo pudesse voar?" },
+    { "id": "a2", "quem": "nina", "texto": "Eu nunca mais ia me atrasar!" }
+  ],
+  "musica": [{ "em": 0, "estilo": "alegre" }],
+  "efeitos": [{ "em": 0, "som": "batida" }, { "em": "a2", "som": "brilho" }]
+}

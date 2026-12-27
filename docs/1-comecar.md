@@ -11,7 +11,7 @@ O resto do kit (3D, vozes, música) é de graça.
 
 1. Crie a sua conta em [github.com](https://github.com) e entre nela **pelo navegador** do celular.
 2. Volte na página deste kit e toque em **Use this template** e depois em **Create a new repository**. Se esse botão não aparecer, toque em **Fork**.
-3. Dê um nome, como `meus-videos`. Pra ninguém ver os seus roteiros, escolha **Private**.
+3. Dê um nome, como `meus-videos`. Pra ninguém ver os seus roteiros, escolha **Private**. (Pelo **Fork** a cópia sempre fica pública, e todo mundo pode ver os roteiros.)
 
 ## 2. Ligue o Claude na sua cópia
 
